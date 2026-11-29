@@ -11,6 +11,7 @@ Set up free, privacy-first app acquisition measurement from your app repository.
 | `doctor` | Read-only checks of access, app configuration, campaign readiness and report evidence |
 | `setup-google-play-reports` (preview) | Guide and resume authorized Play report access using actual server capabilities |
 | `setup-app-store-reports` (preview) | Guide Apple reader setup and bootstrap an initial report request with an approved local helper |
+| `create-apple-report-request` (preview) | Start Apple analytics reports: a reader key first, a temporary Admin key only if no report request exists, kept on the customer's machine and revoked afterwards |
 
 The provider skills and local helpers are open source under Apache-2.0. Version 0.1.9 supports private reader transfer and resumable store setup through MCP, without a browser fallback. The hosted preview enables this workflow. Local MCP connections were checked in Codex and Claude; real owner-authorized provider imports, later scheduled imports and the complete model-led account/provider flow remain unverified. A saved reader or connected source is not proof of installation counts.
 
