@@ -31,6 +31,8 @@ FILES = (
     "skills/setup-app-store-reports/SKILL.md",
     "skills/setup-app-store-reports/agents/openai.yaml",
     "skills/setup-app-store-reports/scripts/apple-bootstrap.mjs",
+    "skills/create-apple-report-request/SKILL.md",
+    "skills/create-apple-report-request/agents/openai.yaml",
     "assets/icon.png",
 )
 
