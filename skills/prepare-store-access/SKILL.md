@@ -23,7 +23,7 @@ For an existing approved Sales and Reports team p8, call local `prepare_apple_re
 
 Return the resulting path to the private transfer workflow with the existing transfer approval. Then resume `advance_provider_setup` and the Apple report skill. A prepared file does not prove report access. Keep Admin bootstrap local and separately authorized for the exact app; never upload a publishing/Admin key as the permanent reader.
 
-If there is no existing authorized Sales and Reports key, report `needs_provider_credential`. Apple's documented key creation is an Account Holder/Admin action in App Store Connect; there is no documented public REST key-generation endpoint for this workflow. Do not promise that a new skill can bypass that first credential or automate Apple sessions. Continue independent Android/report-discovery work.
+If there is no existing authorized Sales and Reports key, report `needs_provider_credential`. Apple's documented key creation is an Account Holder/Admin action in App Store Connect; there is no documented public REST key-generation endpoint for this workflow. Do not promise that a new skill can bypass that first credential or automate Apple sessions. [create-apple-report-request](../create-apple-report-request/SKILL.md) creates that key with the customer: they sign in themselves, and the agent clicks in the console only when they explicitly ask for it. Continue independent Android/report-discovery work.
 
 ## Google: reuse or create a key for an existing reader account
 
