@@ -28,7 +28,7 @@ claude plugin marketplace add InstallTally/installtally-ai-plugins
 claude plugin install installtally@installtally
 ```
 
-Start a new Claude Code session and run `/installtally:setup` or `/installtally:doctor`. Reuse the existing authorized owner MCP connection. The store workflows never open a browser; missing first-time identity/consent is reported as a prerequisite.
+Start a new Claude Code session and run `/installtally:setup` or `/installtally:doctor`. Reuse the existing authorized owner MCP connection. The store workflows never open a browser (except section 3A of `create-apple-report-request`, on the customer's explicit request); missing first-time identity/consent is reported as a prerequisite.
 
 For an existing app, you can explicitly run `/installtally:setup-app-store-reports` or `/installtally:setup-google-play-reports`. To update an older install, run `claude plugin marketplace update installtally`, then `claude plugin update installtally@installtally`, and restart the session.
 
