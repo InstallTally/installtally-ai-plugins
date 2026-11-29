@@ -1,13 +1,13 @@
 ---
 name: setup-app-store-reports
-description: Connect or resume Apple aggregate download reports through InstallTally MCP and its private local credential companion, without opening a browser. Use for iOS report onboarding, approved local Admin bootstrap or pending reports.
+description: Connect or resume Apple aggregate download reports through InstallTally MCP and its private local credential companion, without opening a browser (except the explicitly requested agent-assisted path of create-apple-report-request). Use for iOS report onboarding, approved local Admin bootstrap or pending reports.
 ---
 
 # Set up App Store reports through MCP
 
 Use an already authorized InstallTally workspace owner MCP. Verify the selected app and numeric App Store ID against the repository. List products, App Store sources, periods and jobs first. Reuse the matching app, source and active report request. Keep aggregate measurement without an SDK. Apple report access is independent of the public campaign tag `pt`.
 
-Load and follow [private MCP credential transfer](../setup/references/private-transfer.md). Do not open a browser, panel or provider console at any point, including login or permission repair. The only exception is the agent-assisted path of [create-apple-report-request](../create-apple-report-request/SKILL.md), when the customer explicitly asks the agent to do the App Store Connect work. If the existing owner connection or required local/remote tools are unavailable, report that precise blocker. Do not substitute a generic workflow, browser or raw-key MCP input.
+Load and follow [private MCP credential transfer](../setup/references/private-transfer.md). Do not open a browser, panel or provider console at any point, including login or permission repair. The only exception is section 3A of [create-apple-report-request](../create-apple-report-request/SKILL.md), and only when the customer explicitly asks the agent to do the App Store Connect work in a browser they watch; it never opens the InstallTally panel. If the existing owner connection or required local/remote tools are unavailable, report that precise blocker. Do not substitute a generic workflow, browser or raw-key MCP input.
 
 Use an existing Sales and Reports team reader explicitly selected by the owner. Explain its team-wide access and confirm the intended Apple team/app. Apple does not document report OAuth or API key creation through REST; this skill cannot manufacture a new provider credential. If no authorized reader exists, report `needs_provider_credential` and continue independently ready work. Never silently reuse publishing credentials or upload an Admin key as the permanent reader. The companion reads the selected local file; the server stores the reader encrypted for background work. Request a path/authorization only when a reader is actually available, never contents.
 
