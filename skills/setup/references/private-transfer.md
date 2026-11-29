@@ -1,6 +1,6 @@
 # Private MCP credential transfer
 
-Use only an already authorized InstallTally OAuth owner connection plus the official local MCP companion. Never open a browser, customer panel, provider console, URL elicitation or generic upload form. Never request secrets through MCP form elicitation. A remote server cannot read a local path: the companion reads the explicitly selected file and transfers it directly to the configured API over TLS, outside model context.
+Use only an already authorized InstallTally OAuth owner connection plus the official local MCP companion. Never open a browser, customer panel, provider console, URL elicitation or generic upload form. The only exception is section 3A of [create-apple-report-request](../../create-apple-report-request/SKILL.md), and only when the customer explicitly asks the agent to do the App Store Connect work in a browser they watch; it never opens the InstallTally panel. Never request secrets through MCP form elicitation. A remote server cannot read a local path: the companion reads the explicitly selected file and transfers it directly to the configured API over TLS, outside model context.
 
 ## Load the local companion
 

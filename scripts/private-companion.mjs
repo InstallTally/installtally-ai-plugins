@@ -121,7 +121,7 @@ const tools = [
   { name: 'complete_private_transfer', description: 'Open the encrypted owner-authorized envelope in memory and upload the selected file directly to the configured InstallTally API over TLS. Never returns file content or capability. A successful save does not prove provider access or report imports.',
     inputSchema: object({ recipient_id: string, envelope: object({ version: { const: 1 }, key: string, nonce: string, ciphertext: string }) }) },
   { name: 'cancel_private_transfer', description: 'Discard an ephemeral local recipient. Does not remove existing remote connections or provider permissions.', inputSchema: object({ recipient_id: string }) },
-  { name: 'bootstrap_apple_reports', description: 'Use an explicitly selected private local Admin credential manifest to read/reuse an ONGOING Analytics request for the selected app. Create only with explicit approve_create authorization. Admin key stays local; no browser or key upload. Returns safe request state.',
+  { name: 'bootstrap_apple_reports', description: 'Use an explicitly selected private local credential manifest (Sales and Reports or Admin to read; Admin to create) to read/reuse an ONGOING Analytics request for the selected app. Create only with explicit approve_create authorization. Admin key stays local; no browser or key upload. Returns safe request state.',
     inputSchema: object({ app_id: string, credential_manifest: string, approve_create: { type: 'boolean' } }) }
 ].map(tool => ({ ...tool, annotations: { readOnlyHint: ['check_plugin_version', 'inspect_google_context', 'list_google_reader_candidates'].includes(tool.name), destructiveHint: false, openWorldHint: !['cancel_private_transfer', 'inspect_google_context', 'prepare_apple_reader'].includes(tool.name) } }));
 
@@ -137,7 +137,7 @@ export async function serve() {
       let result;
       if (message.method === 'initialize') {
         if (!['2024-11-05', '2025-03-26', '2025-06-18', '2025-11-25'].includes(message.params?.protocolVersion)) fail('protocol');
-        result = { protocolVersion: message.params.protocolVersion, capabilities: { tools: {} }, serverInfo: { name: 'installtally-private', version: '0.1.9' } };
+        result = { protocolVersion: message.params.protocolVersion, capabilities: { tools: {} }, serverInfo: { name: 'installtally-private', version: '0.1.10' } };
       } else if (message.method === 'ping') result = {};
       else if (message.method === 'tools/list') result = { tools };
       else if (message.method === 'tools/call') {

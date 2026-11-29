@@ -43,6 +43,8 @@ def test_actual_package_build_is_reproducible_and_excludes_private_files(
         assert "installtally-ai-plugin/skills/setup-google-play-reports/SKILL.md" in names
         assert "installtally-ai-plugin/skills/setup-app-store-reports/SKILL.md" in names
         assert "installtally-ai-plugin/skills/setup-app-store-reports/scripts/apple-bootstrap.mjs" in names
+        assert "installtally-ai-plugin/skills/create-apple-report-request/SKILL.md" in names
+        assert "installtally-ai-plugin/skills/create-apple-report-request/agents/openai.yaml" in names
         assert "installtally-ai-plugin/.mcp.json" in names
         assert "installtally-ai-plugin/scripts/private-companion.mjs" in names
         assert "installtally-ai-plugin/scripts/check-plugin-version.mjs" in names
