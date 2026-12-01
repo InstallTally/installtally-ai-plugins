@@ -4,6 +4,8 @@ Set up free, privacy-first app acquisition measurement from your app repository.
 
 [InstallTally](https://installtally.com) · [Create an account](https://app.installtally.com/login) · [MCP documentation](https://installtally.com/docs/mcp/) · [API documentation](https://installtally.com/docs/api/)
 
+[![InstallTally MCP connector](https://glama.ai/mcp/connectors/com.installtally/installtally/badges/score.svg)](https://glama.ai/mcp/connectors/com.installtally/installtally)
+
 | Workflow | Purpose |
 | --- | --- |
 | `setup` | Load the selected store-report skills, connect MCP, reuse/register apps and verify the remaining setup |
