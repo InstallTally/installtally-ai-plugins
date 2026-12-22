@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Exact synthetic test constants"
+regexTarget = "secret"
+regexes = [
+  '^synthetic-application-key-at-least-32-characters$',
+  '^private-fixture-application-key-at-least-32-characters$',
+  '^fixture-application-key-at-least-32-characters$',
+  '^fixture-private-application-key-32-characters$',
+]
